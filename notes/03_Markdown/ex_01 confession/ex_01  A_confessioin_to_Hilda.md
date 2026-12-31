@@ -31,6 +31,14 @@
 
 谢谢你，让我的生活变得那么美好，这是最好的成年礼。
 
+#### Chatting records
+![Feb-Mar](./photo/Feb-Mar.jpg)
+![Apr-May](./photo/Apr-May.jpg)
+![Jun-Jul](./photo/Jun-Jul.jpg)
+![Aug-Sep](./photo/Aug-Sep.jpg)
+![Oct-Nov](./photo/Oct-Nov.jpg)
+![Dec-Jan](./photo/Dec-Jan.jpg)
+
 #### Stupid moment
 
 ![photo]()
