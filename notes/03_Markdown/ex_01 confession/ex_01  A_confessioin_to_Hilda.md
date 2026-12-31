@@ -1,7 +1,8 @@
-# A confession to Hilda
+# A Confession to Hilda
 
-![Festive Family Reunion Portrait](./photo/reunion.jpg "Festive Family Reunion Portrait")
+![Festive Family Reunion Portrait](./photo/reunion.jpg "so beautiful, so i choose this one as the opening😍")
 
+> "love is the greatest magic in all the world."
 ---
 
 ## Happy New Year :fireworks:
@@ -10,11 +11,11 @@
 
 we are so brave
 
-#### stupid moment
+#### Stupid moment
 
 ![photo]()
 
-#### Game time
+#### Game moment
 
 ![game photo]()
 
@@ -32,15 +33,16 @@ we are so brave
 |:---:|:---:|
 |虾皮|笑死我了|
 |⛽|加油|
+|...|...|
 
 ### :rocket: Message for 2027
 
 love you forever. I have always been here with you.
 
 ---
-## What i wish to convey to you
+## What i wish to convey to you :sunflower:
 
-### n reasons why i like you
+### n reasons why i like you :heavy_heart_exclamation:
 
 unordered list:
 - 1
@@ -48,7 +50,7 @@ unordered list:
 - 3
 
 
-### About anxiety and depression
+### About anxiety and depression :worried:
 
 #### what can we do
 
@@ -58,15 +60,19 @@ ordered list:
 2. acid drop
 3. ...
 
-#### My experience
+#### My experience :drop_of_blood:
 
 my experience
 
-#### Some of my suggestions
+#### Some of my suggestions :running_woman:
 
 just my minds.
 
-### winter vacation
+#### About psychological counseling :relieved:
+
+the experience i'm most grateful for.
+
+### winter vacation :partying_face:
 
 what we will do on winter vacation:
 
@@ -93,16 +99,20 @@ what we will do on winter vacation:
 ---
 ## Appendix
 
-### something funny
-![chat with ds]()
+### Something funny
 
-### Love in Mathematical Formulas
+I laughed so hard when i saw this part. **hhhhhhhhhhhhhhhh ↓** 
+![chat with ds](.\photo\funny.png "so funny, right ? hhhhhhh")
+
+### Love in Mathematical Formulas[^formulas]
+
+[^formulas]: The Cartesian heart curve equation.
 
 $$
 x^2 + \left(y - \sqrt[3]{x^2}\right)^2 = 1
-$$
+$$ 
 
-### Love in coding
+### Love in coding[^code]
 
 ```python
 def love(name):
@@ -115,3 +125,10 @@ def love(name):
 
 print(love("Hilda"))
 ```
+
+---
+## End
+
+> "Love is the greatest magic in all the world."
+
+![firework](.\photo\firework.jpg "Happy New Year, I love you forever!!")
