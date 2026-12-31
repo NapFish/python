@@ -41,11 +41,14 @@
 
 #### Stupid moment
 
-![photo]()
+![Stupid(1)](./photo/stupid(1).jpg)
+![Stupid(2)](./photo/stupid(2).jpg)
+![Stupid(3)](./photo/stupid(3).jpg)
+![Stupid(4)](./photo/stupid(4).jpg)
 
 #### Game moment
 
-![game photo]()
+![game](./photo/game.jpg)
 
 #### Sluggish moment
 
