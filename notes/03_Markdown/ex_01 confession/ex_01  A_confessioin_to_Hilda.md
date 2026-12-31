@@ -52,11 +52,15 @@
 
 #### Sluggish moment
 
-![photo]()
+![sluggish(1)](./photo/sluggish(1).jpg)
+![sluggish(2)](./photo/sluggish(2).jpg)
+![sluggish(3)](./photo/sluggish(3).jpg)
 
 #### Joyful moment
 
-![photo]()
+![joyful(1)](./photo/joyful(1).jpg)
+![joyful(2)](./photo/joyful(2).jpg)
+![joyful(3)](./photo/joyful(3).jpg)
 
 #### Memorable moment (HBD & Merry Christmas)
 
