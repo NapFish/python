@@ -82,62 +82,34 @@
 |:---:|:---:|
 |虾皮|笑死我了|
 |⛽|加油|
+|melon|🐱|
+|goofy|🐑|
+|A|哆啦A梦|
 |...|...|
 
 ### :rocket: Message for 2027
 
-love you forever. I have always been here with you.
+May the new year bring you good health, daily joy and contentment, and a lighter heart less burdened by anxiety. May you pursue the studies that truly call to you and discover the things you genuinely hold dear. May your academic endeavors proceed smoothly, and may you attain distinction in your chosen field—uncovering what is most authentic and most captivating within it. May you explore all branches of knowledge with courage, deconstruct the world through fresh and varied perspectives, hold sensibility and reason in harmonious balance, and continue to ponder the frailties of human nature and the worth of life itself.
+
+Love you forever. I have always been here with you. 
 
 ---
-## What i wish to convey to you :sunflower:
 
-### n reasons why i like you :heavy_heart_exclamation:
+## winter vacation :partying_face:
 
-unordered list:
-- 1
-- 2
-- 3
-
-
-### About anxiety and depression :worried:
-
-#### what can we do :pill:
-
-ordered list:
-
-1. hot water
-2. acid drop
-3. ...
-
-#### My experience :drop_of_blood:
-
-my experience
-
-#### Some of my suggestions :running_woman:
-
-just my minds.
-
-#### About psychological counseling :relieved:
-
-the experience i'm most grateful for.
-
-### winter vacation :partying_face:
-
-what we will do on winter vacation:
+what can we do on winter vacation:
 
 - eat:
-  - [ ] hotpot
+  - [ ] cake
+  - [ ] barbecue
+  - [ ] hot pot chicken
   - [ ] ...
 - game:
   - [ ] it takes two
   - [ ] human fall flat
   - [ ] ...
-- music:
-  - [ ] city of star
-  - [ ] the greatest showman
-  - [ ] ...
 - books:
-  - [ ] ...
+  - [ ] ...(so many!!!)
 - deeptalk topic:
   - [ ] gender
   - [ ] depression
