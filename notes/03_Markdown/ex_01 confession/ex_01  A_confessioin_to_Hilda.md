@@ -102,7 +102,7 @@ what we will do on winter vacation:
 ### Something funny
 
 I laughed so hard when i saw this part. **hhhhhhhhhhhhhhhh ↓** 
-![chat with ds](.\photo\funny.png "so funny, right ? hhhhhhh")
+![chat with ds](./photo/funny.png "so funny, right ? hhhhhhh")
 
 do you wanna be my girlfriend :smirk: (Someone is about to claim she's not a lesbian again hhhhhhhhhh:rofl:)
 
