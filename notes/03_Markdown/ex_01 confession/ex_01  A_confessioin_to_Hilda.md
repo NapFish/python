@@ -2,7 +2,7 @@
 
 ![Festive Family Reunion Portrait](./photo/reunion.jpg "so beautiful, so i choose this one as the opening😍")
 
-> "love is the greatest magic in all the world."
+> *2026-2027 Hilda and Cecelia :people_hugging:*
 ---
 
 ## Happy New Year :fireworks:
@@ -52,7 +52,7 @@ unordered list:
 
 ### About anxiety and depression :worried:
 
-#### what can we do
+#### what can we do :pill:
 
 ordered list:
 
@@ -104,6 +104,8 @@ what we will do on winter vacation:
 I laughed so hard when i saw this part. **hhhhhhhhhhhhhhhh ↓** 
 ![chat with ds](.\photo\funny.png "so funny, right ? hhhhhhh")
 
+do you wanna be my girlfriend :smirk: (Someone is about to claim she's not a lesbian again hhhhhhhhhh:rofl:)
+
 ### Love in Mathematical Formulas[^formulas]
 
 [^formulas]: The Cartesian heart curve equation.
@@ -113,6 +115,8 @@ x^2 + \left(y - \sqrt[3]{x^2}\right)^2 = 1
 $$ 
 
 ### Love in coding[^code]
+
+[^code]: Logically speaking, what this code is trying to express is `"Hilda, i love you infinitely."`. The code means that the variable `heartbeat` starts at `0` and keeps increasing until it reaches `INF(infinity)`, at which point it stops. However, objectively speaking, there is a flaw in this code: it gets stuck in the loop forever and can never actually reach `INF (infinity)`. So, just take it as the intended meaning.
 
 ```python
 def love(name):
