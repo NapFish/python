@@ -51,9 +51,23 @@
 
 ![photo]()
 
-#### Joy moment
+#### Joyful moment
 
 ![photo]()
+
+#### Memorable moment (HBD & Merry Christmas)
+
+##### HBD
+
+![HBD(1)](./photo/HBD(1).jpg)
+![HBD(2)](./photo/HBD(2).jpg)
+![HBD(3)](./photo/HBD(3).jpg)
+![HBD(4)](./photo/HBD(4).jpg)
+
+##### Merry Christmas
+
+![Xmas(1)](./photo/Xmas(1).jpg)
+![Xmas(2)](./photo/Xmas(2).jpg)
 
 #### Our own secret code
 
