@@ -135,4 +135,4 @@ print(love("Hilda"))
 
 > "Love is the greatest magic in all the world."
 
-![firework](.\photo\firework.jpg "Happy New Year, I love you forever!!")
+![firework](./photo/firework.jpg "Happy New Year, I love you forever!!")
